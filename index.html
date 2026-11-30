@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>11월 하루 한장</title>
+    <title>12월 하루 한장</title>
     <style>
         :root {
             --main-bg: #fdfcf0;
@@ -326,10 +326,11 @@
         <h2 style="font-size: 3rem; margin-bottom: 10px; border-bottom: none; color: #e65100;">💡 달력 일정 힌트 카드</h2>
         <p style="font-size: 1.5rem; color: #555; margin-bottom: 20px;">칠판을 보고 빈칸에 알맞은 글자를 적어보세요!</p>
         <div class="hint-modal-grid">
-            <div><span class="day-label">4일:</span> 🥋 태권도 수업 시작일</div>
-            <div><span class="day-label">19일:</span> 🏠 재량휴업일</div>
-            <div><span class="day-label">23일:</span> 🎭 예술(연극) 수업</div>
-            <div><span class="day-label">25~26일:</span> 🩺 결핵검진</div>
+            <div><span class="day-label">2일:</span> 🥋 태권도 수업 시작일</div>
+            <div><span class="day-label">4일, 11일:</span> 🍳 요리 수업</div>
+            <div><span class="day-label">18일:</span> 🚌 현장체험학습</div>
+            <div><span class="day-label">23일:</span> 🥋 태권도 수업 종료일</div>
+            <div><span class="day-label">24일:</span> 🎅 산타데이 행사</div>
         </div>
         <button class="close-modal" onclick="closeHintModal()">닫기 ✖️</button>
     </div>
@@ -369,7 +370,7 @@
 <div class="container">
     <!-- STEP 1: 달력 읽기 -->
     <section class="step-section active" id="step1">
-        <h2>📅 <span class="print-box month-box">11</span>월 달력 읽기</h2>
+        <h2>📅 <span class="print-box month-box">12</span>월 달력 읽기</h2>
         <div class="calendar-grid">
             <div class="day-header" style="color:red"><span class="print-box">일</span></div>
             <div class="day-header"><span class="print-box">월</span></div>
@@ -379,37 +380,40 @@
             <div class="day-header"><span class="print-box">금</span></div>
             <div class="day-header" style="color:blue"><span class="print-box">토</span></div>
             
-            <!-- 2026년 11월 1일 일요일 시작 (빈칸 없음, 30일까지) -->
-            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 1)">1</div>
-            <div class="day" onclick="selectDay(this, 2)">2</div>
+            <!-- 2026년 12월 1일 화요일 시작 (일, 월 빈칸 2개, 31일까지) -->
+            <div></div>
+            <div></div>
+            <div class="day" onclick="selectDay(this, 1)">1</div>
+            <div class="day" onclick="selectDay(this, 2)">2<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🥋태권도 수업 시작일</span></div>
             <div class="day" onclick="selectDay(this, 3)">3</div>
-            <div class="day" onclick="selectDay(this, 4)">4<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🥋태권도 수업 시작일</span></div>
-            <div class="day" onclick="selectDay(this, 5)">5</div>           
-            <div class="day" onclick="selectDay(this, 6)">6</div>
-            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 7)">7</div>
-            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 8)">8</div>
+            <div class="day" onclick="selectDay(this, 4)">4<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🍳요리 수업</span></div>
+            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 5)">5</div>
+            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 6)">6</div>
+            <div class="day" onclick="selectDay(this, 7)">7</div>
+            <div class="day" onclick="selectDay(this, 8)">8</div>
             <div class="day" onclick="selectDay(this, 9)">9</div>
             <div class="day" onclick="selectDay(this, 10)">10</div>
-            <div class="day" onclick="selectDay(this, 11)">11</div>
-            <div class="day" onclick="selectDay(this, 12)">12</div>
-            <div class="day" onclick="selectDay(this, 13)">13</div>
-            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 14)">14</div>
-            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 15)">15</div>
+            <div class="day" onclick="selectDay(this, 11)">11<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🍳요리 수업</span></div>
+            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 12)">12</div>
+            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 13)">13</div>
+            <div class="day" onclick="selectDay(this, 14)">14</div>
+            <div class="day" onclick="selectDay(this, 15)">15</div>
             <div class="day" onclick="selectDay(this, 16)">16</div>
             <div class="day" onclick="selectDay(this, 17)">17</div>
-            <div class="day" onclick="selectDay(this, 18)">18</div>
-            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 19)">19<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🏠재량휴업일</span></div>
-            <div class="day" onclick="selectDay(this, 20)">20</div>
-            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 21)">21</div>
-            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 22)">22</div>
-            <div class="day" onclick="selectDay(this, 23)">23<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🎭예술(연극) 수업</span></div>
-            <div class="day" onclick="selectDay(this, 24)">24</div>
-            <div class="day" onclick="selectDay(this, 25)">25<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🩺결핵검진</span></div>            
-            <div class="day" onclick="selectDay(this, 26)">26<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🩺결핵검진</span></div>
-            <div class="day" onclick="selectDay(this, 27)">27</div>
-            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 28)">28</div>
-            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 29)">29</div>
+            <div class="day" onclick="selectDay(this, 18)">18<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🚌현장체험학습</span></div>
+            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 19)">19</div>
+            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 20)">20</div>
+            <div class="day" onclick="selectDay(this, 21)">21</div>
+            <div class="day" onclick="selectDay(this, 22)">22</div>
+            <div class="day" onclick="selectDay(this, 23)">23<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🥋태권도 수업 종료일</span></div>
+            <div class="day" onclick="selectDay(this, 24)">24<br><span style="display:block; font-size:0.9rem; color:#d32f2f; margin-top:4px;">🎅산타데이 행사</span></div>
+            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 25)">25</div>
+            <div class="day" style="color:blue; font-weight:bold;" onclick="selectDay(this, 26)">26</div>
+            <div class="day" style="color:red; font-weight:bold;" onclick="selectDay(this, 27)">27</div>
+            <div class="day" onclick="selectDay(this, 28)">28</div>
+            <div class="day" onclick="selectDay(this, 29)">29</div>
             <div class="day" onclick="selectDay(this, 30)">30</div>
+            <div class="day" onclick="selectDay(this, 31)">31</div>
         </div>
         <div id="dateText" class="display-text">날짜를 눌러주세요 👆</div>
         
@@ -424,7 +428,7 @@
                 <p class="adv-text">위에 있는 달력을 터치하면 마법처럼 내 퍼즐이 생겨요! (단어를 누르면 알맞은 칸에 쏙 들어가요)</p>
                 <div class="sentence-display" id="sentence1">
                     <div class="word-slot" data-hint="오늘은" data-expect="오늘은"></div>
-                    <div class="word-slot" data-hint="11월" data-expect="11월"></div>
+                    <div class="word-slot" data-hint="12월" data-expect="12월"></div>
                     <div class="word-slot" data-hint="O일" data-role="day"></div>
                     <div class="word-slot" data-hint="O요일" data-role="weekday"></div>
                     <div class="word-slot" data-hint="입니다." data-expect="입니다."></div>
@@ -434,7 +438,7 @@
                 </div>
                 <div class="word-pool" id="pool1">
                     <div class="word-chip" onclick="tapWord(this, 1)">오늘은</div>
-                    <div class="word-chip" onclick="tapWord(this, 1)">11월</div>
+                    <div class="word-chip" onclick="tapWord(this, 1)">12월</div>
                     <div class="word-chip" onclick="tapWord(this, 1)">입니다.</div>
                     <div class="word-chip" onclick="tapWord(this, 1)">하는 날</div>
                     <div class="word-chip" onclick="tapWord(this, 1)">입니다.</div>
@@ -581,8 +585,8 @@
             <div class="pool-group">
                 <div class="pool-label" style="color: #d32f2f;">✨ 특별수업:</div>
                 <div class="item-list">
-                    <div class="drag-item special" draggable="true" ondragstart="drag(event, 'sub')" onclick="autoFill(this, 'sub')">🎭 예술(연극) 수업</div>
-                    <div class="drag-item special" draggable="true" ondragstart="drag(event, 'sub')" onclick="autoFill(this, 'sub')">🩺 결핵검진</div>
+                    <div class="drag-item special" draggable="true" ondragstart="drag(event, 'sub')" onclick="autoFill(this, 'sub')">🎅 산타데이</div>
+                    <div class="drag-item special" draggable="true" ondragstart="drag(event, 'sub')" onclick="autoFill(this, 'sub')">🍳 요리수업</div>
                 </div>
             </div>
         </div>
@@ -632,13 +636,13 @@
                     <span style="font-weight:bold;">🍚 밥 (좌하단):</span> 
                     <button class="btn-select-icon" id="btn_m0_icon" onclick="openCategoryModal(0)">🍚 선택</button>
                     <input type="hidden" id="m0_emoji_val" value="🍚">
-                    <input type="text" id="m0_text" class="menu-input" oninput="saveAppState()" value="차조밥" placeholder="메뉴 이름">
+                    <input type="text" id="m0_text" class="menu-input" oninput="saveAppState()" value="흑미밥" placeholder="메뉴 이름">
                 </div>
                 <div class="menu-input-group" style="display:flex; align-items:center; gap:5px; background:white; padding:10px; border-radius:10px;">
                     <span style="font-weight:bold;">🍲 국 (우하단):</span> 
                     <button class="btn-select-icon" id="btn_m1_icon" onclick="openCategoryModal(1)">🍲 선택</button>
                     <input type="hidden" id="m1_emoji_val" value="🍲">
-                    <input type="text" id="m1_text" class="menu-input" oninput="saveAppState()" value="오징어무국">
+                    <input type="text" id="m1_text" class="menu-input" oninput="saveAppState()" value="쇠고기무국">
                 </div>
                 <div class="menu-input-group" style="display:flex; align-items:center; gap:5px; background:white; padding:10px; border-radius:10px;">
                     <span style="font-weight:bold;">🥗 반찬1(좌상단):</span> 
@@ -650,19 +654,19 @@
                     <span style="font-weight:bold;">🥢 반찬2(중좌측):</span> 
                     <button class="btn-select-icon" id="btn_m3_icon" onclick="openCategoryModal(3)">🥬 선택</button>
                     <input type="hidden" id="m3_emoji_val" value="🥬">
-                    <input type="text" id="m3_text" class="menu-input" oninput="saveAppState()" value="애호박새송이볶음">
+                    <input type="text" id="m3_text" class="menu-input" oninput="saveAppState()" value="삼색나물무침">
                 </div>
                 <div class="menu-input-group" style="display:flex; align-items:center; gap:5px; background:white; padding:10px; border-radius:10px;">
                     <span style="font-weight:bold;">🥢 반찬3(중우측):</span> 
                     <button class="btn-select-icon" id="btn_m4_icon" onclick="openCategoryModal(4)">🍎 선택</button>
                     <input type="hidden" id="m4_emoji_val" value="🍎">
-                    <input type="text" id="m4_text" class="menu-input" oninput="saveAppState()" value="골드키위">
+                    <input type="text" id="m4_text" class="menu-input" oninput="saveAppState()" value="사과">
                 </div>
                 <div class="menu-input-group" style="display:flex; align-items:center; gap:5px; background:white; padding:10px; border-radius:10px;">
                     <span style="font-weight:bold;">🍖 메인 (우상단):</span> 
                     <button class="btn-select-icon" id="btn_m5_icon" onclick="openCategoryModal(5)">🍖 선택</button>
                     <input type="hidden" id="m5_emoji_val" value="🍖">
-                    <input type="text" id="m5_text" class="menu-input" oninput="saveAppState()" value="로제미트볼조림">
+                    <input type="text" id="m5_text" class="menu-input" oninput="saveAppState()" value="소시지채소오븐구이">
                 </div>
             </div>
             
@@ -888,7 +892,7 @@
 
 <script>
     // 로컬 스토리지 저장 키 (새로고침 시 유지용)
-    const STORAGE_KEY = 'haru_hanjang_november_state_v1';
+    const STORAGE_KEY = 'haru_hanjang_december_state_v1';
     let isRestoringState = false;
     let selectedCalendarDay = null;
     let selectedWeatherInfo = null;
@@ -913,16 +917,17 @@
         "급식실": "급식실.jpg"
     };
 
-    // 11월 주요 일정 데이터 (인쇄용 부록 및 달력 공유)
-    const novemberEvents = {
-        4: { emoji: '🥋', text: '태권도 수업 시작일' },
-        19: { emoji: '🏠', text: '재량휴업일' },
-        23: { emoji: '🎭', text: '예술(연극) 수업' },
-        25: { emoji: '🩺', text: '결핵검진' },
-        26: { emoji: '🩺', text: '결핵검진' }
+    // 12월 주요 일정 데이터 (인쇄용 부록 및 달력 공유)
+    const decemberEvents = {
+        2: { emoji: '🥋', text: '태권도 수업 시작일' },
+        4: { emoji: '🍳', text: '요리 수업' },
+        11: { emoji: '🍳', text: '요리 수업' },
+        18: { emoji: '🚌', text: '현장체험학습' },
+        23: { emoji: '🥋', text: '태권도 수업 종료일' },
+        24: { emoji: '🎅', text: '산타데이 행사' }
     };
 
-    // 인쇄용 [가] 오려붙이기 조각 페이지 자동 생성 (11월 1일 ~ 30일)
+    // 인쇄용 [가] 오려붙이기 조각 페이지 자동 생성 (12월 1일 ~ 31일)
     function buildPrintCutoutSection() {
         const container = document.getElementById('printCutoutSection');
         if (!container) return;
@@ -933,17 +938,17 @@
             <div class="cutout-group">
                 <h4>[월 / 요일 조각]</h4>
                 <div class="cutout-grid" style="grid-template-columns: repeat(8, 1fr) !important;">
-                    <div class="cutout-item month-cutout">11</div>
+                    <div class="cutout-item month-cutout">12</div>
                     ${weekDays.map(w => `<div class="cutout-item">${w}</div>`).join('')}
                 </div>
             </div>
             <div class="cutout-group">
-                <h4>[날짜 및 행사 조각 (1일 ~ 30일)]</h4>
+                <h4>[날짜 및 행사 조각 (1일 ~ 31일)]</h4>
                 <div class="cutout-grid">
         `;
 
-        for (let d = 1; d <= 30; d++) {
-            const ev = novemberEvents[d];
+        for (let d = 1; d <= 31; d++) {
+            const ev = decemberEvents[d];
             const evHtml = ev
                 ? `<span class="event-wrapper"><i class="emoji">${ev.emoji}</i><span class="text">${ev.text}</span></span>`
                 : '';
@@ -1150,10 +1155,10 @@
         selectedCalendarDay = day;
 
         const weekDays = ['일', '월', '화', '수', '목', '금', '토'];
-        const dayOfWeek = weekDays[(day - 1) % 7]; // 2026년 11월 1일 일요일 시작 기준
-        document.getElementById('dateText').innerHTML = `오늘은 <span style="color:#d32f2f; text-decoration:underline;">11월 ${day}일 ${dayOfWeek}요일</span> 입니다!`;
+        const dayOfWeek = weekDays[(day + 1) % 7]; // 2026년 12월 1일 화요일 시작 기준
+        document.getElementById('dateText').innerHTML = `오늘은 <span style="color:#d32f2f; text-decoration:underline;">12월 ${day}일 ${dayOfWeek}요일</span> 입니다!`;
         
-        speakText(`11월 ${day}일 ${dayOfWeek}요일`);
+        speakText(`12월 ${day}일 ${dayOfWeek}요일`);
 
         generateOrUpdateWord(1, 'day', day + '일');
         generateOrUpdateWord(1, 'weekday', dayOfWeek + '요일');
@@ -1161,7 +1166,7 @@
         let eventText = "열심히 공부"; 
         const eventSpan = el.querySelector('span');
         if (eventSpan) {
-            eventText = eventSpan.innerText.replace(/[🏖️👫🚨🎵👊🌱🦷㉦🥋☕🏆🌊🏫🗳️⛰️🌕🔴🇰🇷🧯🩺🛍️🏛️🏠🎭]/g, '').trim();
+            eventText = eventSpan.innerText.replace(/[🏖️👫🚨🎵👊🌱🦷㉦🥋☕🏆🌊🏫🗳️⛰️🌕🔴🇰🇷🧯🩺🛍️🏛️🏠🎭🍳🚌🎅]/g, '').trim();
         }
         generateOrUpdateWord(1, 'event', eventText + '(을)를');
         saveAppState();
@@ -1222,7 +1227,7 @@
         ev.preventDefault();
         const targetType = ev.target.getAttribute('data-type');
         if (draggedType === targetType && targetType !== 'meal') {
-            const isSpecial = ["박물관", "건강검진", "플리마켓", "카페탐방", "연극", "결핵검진"].some(w => draggedData.includes(w));
+            const isSpecial = ["박물관", "건강검진", "플리마켓", "카페탐방", "연극", "결핵검진", "산타데이", "요리수업"].some(w => draggedData.includes(w));
             applyZoneStyle(ev.target, draggedData, targetType, isSpecial);
             saveAppState();
         }
